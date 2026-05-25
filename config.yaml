@@ -1,0 +1,19 @@
+model: mimo-v2.5-pro
+agents:
+  review:
+    enabled: true
+    depth: deep
+    checks: [security, performance, style, bugs]
+  test:
+    enabled: true
+    coverage_target: 80
+  docs:
+    enabled: true
+    format: markdown
+  refactor:
+    enabled: true
+    style: clean-code
+api:
+  endpoint: https://api.mimo.xiaomi.com/v1
+  timeout: 30
+  retries: 3
